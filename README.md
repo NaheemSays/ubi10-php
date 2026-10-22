@@ -12,7 +12,6 @@ Create dockerfile to customise UBI10 image to:
 - install EPEL repository from rpm
 - Install Centos Stream repositories from rpm
 - dnf update epel* and centos* to make sure latest version of repository files are installed.
-- ~~Enable usr/bin/crb~~
 - install the following packages:
     - jq
     - composer
