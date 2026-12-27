@@ -35,7 +35,7 @@ RUN set -eux; \
     /opt/weasyprint/bin/pip install --upgrade pip && \
     /opt/weasyprint/bin/pip install \
         --no-cache-dir \
-        "weasyprint==66.0" && \
+        "weasyprint==70.0" && \
     dnf clean all && \
     rm -rf /var/cache/dnf
 
